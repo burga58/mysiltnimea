@@ -5,7 +5,7 @@ Custom extension repository for the [Mangayomi](https://github.com/kodjodevf/man
 ## Add to Mangayomi
 In the app: **More → Settings → Browse → Extension repos**, then add:
 
-- Manga: `https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/index.json`
+- Manga: `https://raw.githubusercontent.com/burga58/mysiltnimea/main/index.json`
 - Anime: `https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/anime_index.json`
 - Novel: `https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/novel_index.json`
 
