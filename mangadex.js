@@ -3,7 +3,7 @@ const mangayomiSources = [{
   "lang": "en",
   "baseUrl": "https://mangadex.org",
   "apiUrl": "https://api.mangadex.org",
-  "iconUrl": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/javascript/icon/en.mangadex.png",
+  "iconUrl": "https://raw.githubusercontent.com/burga58/mysiltnimea/main/javascript/icon/en.mangadex.png",
   "typeSource": "single",
   "itemType": 0,
   "isNsfw": false,
