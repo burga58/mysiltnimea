@@ -4,7 +4,7 @@
     "lang": "en",
     "baseUrl": "https://mangadex.org",
     "apiUrl": "https://api.mangadex.org",
-    "iconUrl": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/javascript/icon/en.mangadex.png",
+    "iconUrl": "https://raw.githubusercontent.com/burga58/mysiltnimea/main/javascript/icon/en.mangadex.png",
     "typeSource": "single",
     "itemType": 0,
     "isNsfw": false,
@@ -14,7 +14,7 @@
     "pkgPath": "manga/src/en/mangadex.js",
     "id": 502604170,
     "sourceCodeLanguage": 1,
-    "sourceCodeUrl": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/javascript/manga/src/en/mangadex.js",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/burga58/mysiltnimea/main/javascript/manga/src/en/mangadex.js",
     "hasCloudflare": false,
     "isManga": true
   }
