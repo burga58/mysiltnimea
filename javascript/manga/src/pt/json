@@ -1,0 +1,40 @@
+[
+  {
+    "name": "MangaDex (sample)",
+    "lang": "en",
+    "baseUrl": "https://mangadex.org",
+    "apiUrl": "https://api.mangadex.org",
+    "iconUrl": "https://raw.githubusercontent.com/burga58/mysiltnimea/main/javascript/icon/en.mangadex.png",
+    "typeSource": "single",
+    "itemType": 0,
+    "isNsfw": false,
+    "version": "0.0.1",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "pkgPath": "manga/src/en/mangadex.js",
+    "id": 502604170,
+    "sourceCodeLanguage": 1,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/burga58/mysiltnimea/main/javascript/manga/src/en/mangadex.js",
+    "hasCloudflare": false,
+    "isManga": true
+  },
+  {
+    "name": "MangaDex (PT-BR)",
+    "lang": "pt-br",
+    "baseUrl": "https://mangadex.org",
+    "apiUrl": "https://api.mangadex.org",
+    "iconUrl": "https://raw.githubusercontent.com/burga58/mysiltnimea/main/javascript/icon/pt.mangadex.png",
+    "typeSource": "single",
+    "itemType": 0,
+    "isNsfw": false,
+    "version": "0.0.1",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "pkgPath": "manga/src/pt/mangadex.js",
+    "id": 1248181879,
+    "sourceCodeLanguage": 1,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/burga58/mysiltnimea/main/javascript/manga/src/pt/mangadex.js",
+    "hasCloudflare": false,
+    "isManga": true
+  }
+]
